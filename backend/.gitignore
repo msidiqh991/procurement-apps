@@ -1,0 +1,17 @@
+# Environment Variables
+.env
+
+# Go Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+procurement-backend
+procurement-backend.exe
+
+# Go workspace file
+go.work
+
+# Go build cache
+.cache/
